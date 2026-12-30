@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Job Interview Simulator · SDU</title>
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<header><div class="wrap"><b class="brand">SDU</b><span>AI in Accounting and Business</span></div></header>
+<main class="wrap">
+<section id="intro">
+<div>
+<p class="label">Interview practice</p>
+<h1>AI Job Interview<br>Simulator<span>.</span></h1>
+<p class="lead">Practice for a junior business role with two AI-generated questions and personal feedback on your answers.</p>
+<button id="start">Start Interview <span aria-hidden="true">→</span></button>
+</div>
+<svg class="art" viewBox="0 0 400 330" aria-hidden="true">
+<defs>
+<pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.25" fill="#b4a994"/></pattern>
+<pattern id="lines" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(42)"><path d="M1 0V6" stroke="#142f3e" stroke-width="2"/></pattern>
+</defs>
+<circle cx="200" cy="165" r="152" fill="url(#dots)"/>
+<g stroke="#142f3e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(-8 157 128)">
+<path id="bubble" d="M68 55H230Q256 55 256 81V164Q256 190 230 190H124L75 225L80 190H68Q42 190 42 164V81Q42 55 68 55Z" fill="url(#lines)" transform="translate(-7 9)"/>
+<path d="M68 55H230Q256 55 256 81V164Q256 190 230 190H124L75 225L80 190H68Q42 190 42 164V81Q42 55 68 55Z" fill="#ff8758"/>
+<path d="M122 104C122 76 172 76 172 102C172 120 148 117 148 135" fill="none" stroke-width="11"/>
+<circle cx="148" cy="157" r="5" fill="#142f3e"/>
+</g>
+<g transform="rotate(8 264 216)">
+<path d="M194 149H326Q352 149 352 175V239Q352 265 326 265H322L327 295L282 265H194Q168 265 168 239V175Q168 149 194 149Z" fill="#142f3e" transform="translate(-5 8)"/>
+<path d="M194 149H326Q352 149 352 175V239Q352 265 326 265H322L327 295L282 265H194Q168 265 168 239V175Q168 149 194 149Z" fill="#fffdf7"/>
+<path d="M208 190H311M208 209H311M208 228H272" stroke-width="6"/>
+</g>
+<path d="M306 43Q308 72 334 75Q308 77 306 105Q303 77 278 75Q303 72 306 43Z" fill="#ffce71"/>
+<path d="M48 252v32m-16-16h32M343 101v20m-10-10h20M122 254l-10 18m23-12v20" fill="none"/>
+</g></svg>
+</section>
+<section id="session" hidden>
+<div class="row"><p class="label" id="step"></p><button class="link" id="restart">Restart interview</button></div>
+<div class="progress"><i></i><i></i><i></i></div>
+<h2 id="question" tabindex="-1"></h2>
+<form hidden>
+<label for="answer">Your answer</label>
+<textarea id="answer" maxlength="1500" rows="6" placeholder="Type your answer here…" required></textarea>
+<div class="row"><small id="count"></small><button id="submit">Submit answer</button></div>
+</form>
+<div id="review" hidden><div id="feedback"></div>
+<details><summary>Review questions and answers</summary><div id="history"></div></details>
+<button id="download">Download transcript ↓</button></div>
+</section>
+<p role="status" id="status"></p>
+<p role="alert" id="error"></p>
+<ol id="steps">
+<li><strong>01</strong><div><b>AI fundamentals</b><p>Explain a core concept.</p></div></li>
+<li><strong>02</strong><div><b>Business scenario</b><p>Apply your answer at work.</p></div></li>
+<li><strong>03</strong><div><b>Personal feedback</b><p>Review and download.</p></div></li>
+</ol>
+<footer><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><span>Cloudflare Workers AI processes your answers externally. Avoid sensitive information. Session data expires after 30 minutes of inactivity. Download before leaving or restarting.</span></footer>
+</main>
+</body></html>

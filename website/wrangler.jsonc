@@ -1,0 +1,9 @@
+{
+  "name": "sdu-interview",
+  "main": "worker.js",
+  "compatibility_date": "2026-03-01",
+  "assets": {"directory": "./public", "run_worker_first": ["/api/*"]},
+  "ai": {"binding": "AI", "remote": true},
+  "durable_objects": {"bindings": [{"name": "SESSIONS", "class_name": "Interview"}]},
+  "migrations": [{"tag": "v1", "new_sqlite_classes": ["Interview"]}]
+}
